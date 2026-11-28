@@ -1,10 +1,19 @@
 # 📊 Análise de Vendas com R
 
-## 🎯 Sobre o Projeto
+## 🎯 Objetivo
 
-Este projeto foi desenvolvido para praticar análise de dados utilizando R e RStudio com o dataset Superstore.
+Este projeto foi desenvolvido para praticar análise de dados utilizando a linguagem R e o ambiente RStudio.
 
-O objetivo foi explorar dados de vendas, realizar cálculos estatísticos básicos e criar visualizações gráficas para identificar padrões de negócio.
+A análise foi realizada com o dataset Superstore, contendo informações de pedidos, categorias de produtos, clientes e vendas.
+
+## 📚 O que foi realizado
+
+- Importação de arquivos CSV
+- Manipulação de dados em R
+- Análise exploratória de dados
+- Cálculo de indicadores de vendas
+- Criação de gráficos com ggplot2
+- Interpretação de resultados
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -15,29 +24,52 @@ O objetivo foi explorar dados de vendas, realizar cálculos estatísticos básic
 
 ## 📂 Estrutura do Projeto
 
-- analise_vendas.R
-- Dados/Superstore.csv
-- Imagens/vendas_categoria.png
+```text
+analise-vendas-r
+│
+├── Dados
+│   └── Superstore.csv
+│
+├── Imagens
+│   └── vendas_categoria.png
+│
+├── analise_vendas.R
+│
+└── README.md
+```
 
-## 📈 Resultados Obtidos
+## 📈 Resultados
 
-- Total de vendas: 2.297.201
-- Quantidade de registros analisados: 9.994
+### Total de vendas
 
-### Vendas por Categoria
+O dataset apresentou um volume total de vendas de:
 
-| Categoria | Vendas |
-|-----------|---------:|
+**2.297.201**
+
+### Vendas por categoria
+
+| Categoria | Total de Vendas |
+|-----------|---------------:|
 | Technology | 836.154 |
 | Furniture | 741.999 |
 | Office Supplies | 719.047 |
 
 ## 💡 Principais Insights
 
-A categoria Technology apresentou o maior volume de vendas, representando a principal fonte de receita do conjunto de dados analisado.
+- Technology foi a categoria com maior faturamento.
+- Furniture apresentou desempenho intermediário.
+- Office Supplies também teve participação significativa nas vendas.
+- Os dados demonstram a importância da análise de categorias para apoiar decisões de negócio.
+
+## 🚀 Próximos Passos
+
+- Criar novos gráficos
+- Analisar lucro por categoria
+- Identificar produtos mais vendidos
+- Construir dashboard interativo
 
 ## 👩‍💻 Autora
 
 Maristela Costa
 
-Estudante de Sistemas de Informação com interesse em Análise de Dados, Business Intelligence e Cibersegurança.
+Estudante de Sistemas de Informação com foco em Análise de Dados, Business Intelligence e Cibersegurança.
